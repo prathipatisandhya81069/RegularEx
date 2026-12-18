@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    numbers:<input type="number" id="number"> <br>
+    city<input type="text" id="city"> <br>
+    mbl<input type="number" id="mbl"> <br>
+    email:<input type="email" id="email"> <br>
+    password:<input type="password" id="pwd"><br>
+    <button onClick="check()">submit</button>
+    <script>
+        function check(){
+            let num=document.getElementById("number").value;
+             let rexnum=/^[0-9]+$/;
+             
+            if(rexnum.test(num)){
+                alert(num);
+            }else{
+                alert("please enter proper number")
+            }
+
+            let city=document.getElementById("city").value;
+            let rexcity=/^[A-Za-z]{3,10}$/
+
+            if(rexcity.test(city)){
+                alert(city);
+            }
+            else{
+                alert("please enter proper city");
+            }
+
+            let mbl=document.getElementById("mbl").value;
+            let rexmbl=/^[6-9][0-9]{9}$/
+
+            if(rexmbl.test(mbl)){
+                alert(mbl);
+            }
+             else{
+                alert("please enter proper mbl num");
+            }
+
+
+            let email=document.getElementById("email").value;
+            let rexemail=/^(?=.{10,}$)[a-zA-Z0-9.+#&%!]+@[a-zA-Z0-9]+\.[a-z]$/
+
+            if(rexemail.test(email)){
+                alert(email);
+            }
+             else{
+                alert("please enter proper email");
+            }
+
+            let pwd=document.getElementById("pwd").value;
+            let rexpwd=/^.{6,}$/  
+            if(rexpwd.test(pwd)){
+                alert(pwd);
+            }
+            else{
+                alert("please enter a proper pwd")
+            }
+        } 
+       
+    </script>
+</body>
+</html>
